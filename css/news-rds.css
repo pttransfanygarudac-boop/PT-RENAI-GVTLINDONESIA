@@ -1,0 +1,11 @@
+/* Tata letak untuk berita RDS saja. Warna dan efek mengikuti tema asli. */
+.news-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.featured-news{width:min(calc(100% - 40px),var(--max));margin-inline:auto}
+@media(min-width:900px){.featured-news-card{display:grid;grid-template-columns:1.25fr 1fr;align-items:center}}
+main article.card{padding:clamp(20px,5vw,48px);max-width:860px;margin-inline:auto}
+main article.card p,main article.card h2{margin-top:16px}
+main article.card .news-thumb{margin-top:20px}
+.rds-location{margin-top:18px;display:grid;gap:14px;justify-items:start}
+.rds-location address{font-style:normal;line-height:1.7}
+.rds-location iframe{width:100%;aspect-ratio:4/3;border:1px solid var(--line);border-radius:var(--radius)}
+@media(min-width:700px){.rds-location iframe{aspect-ratio:16/9}}
